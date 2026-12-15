@@ -1,0 +1,21 @@
+<section id="serveur-accueil" lang="fr" class="s-a" data-transition="fade">
+<p class="eyebrow">CORRECTION · 2/6</p>
+<h2>Serveur : menu et boucle d’accueil</h2>
+<div class="codebox" style=""><pre class="code"><span class="k">var</span> menu = <span class="k">new</span> Dictionary&lt;int, (string Plat, decimal Prix)&gt;
+{
+    [<span class="n">1</span>] = (<span class="s">"Café"</span>, <span class="n">10m</span>),
+    [<span class="n">2</span>] = (<span class="s">"Thé"</span>, <span class="n">12m</span>),
+    [<span class="n">3</span>] = (<span class="s">"Croissant"</span>, <span class="n">8m</span>),
+};
+
+<span class="k">var</span> listener = <span class="k">new</span> TcpListener(IPAddress.Loopback, <span class="n">5051</span>);
+listener.Start();
+Console.WriteLine(<span class="s">"Serveur démarré sur 127.0.0.1:5051"</span>);
+
+<span class="k">while</span> (<span class="k">true</span>)
+{
+    <span class="k">var</span> client = <span class="k">await</span> listener.AcceptTcpClientAsync();
+    _ = Task.Run(() =&gt; HandleClient(client));   <span class="c">// une tâche par client</span>
+}</pre></div>
+<aside>Le menu est en lecture seule : partageable entre tâches sans verrou. Task.Run permet d’accepter le client suivant immédiatement.</aside>
+</section>

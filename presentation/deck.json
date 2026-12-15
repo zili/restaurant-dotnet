@@ -1,0 +1,69 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-15T15:00:00Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "TP Restaurant Client/Serveur — Diagramme de séquence et correction",
+ "order": [
+  "cover",
+  "objectifs",
+  "enonce",
+  "donnees",
+  "notation",
+  "sequence",
+  "protocole",
+  "archi",
+  "structure",
+  "serveur-accueil",
+  "serveur-boucle",
+  "serveur-menu",
+  "serveur-commande",
+  "client",
+  "pieges",
+  "demo",
+  "bonus",
+  "merci"
+ ],
+ "cover": "cover",
+ "sections": {
+  "s1": {
+   "description": "Présentation du TP et des données",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Diagramme de séquence et protocole",
+   "start": "notation"
+  },
+  "s3": {
+   "description": "Correction du code serveur et client",
+   "start": "structure"
+  },
+  "s4": {
+   "description": "Pièges, démonstration et extensions",
+   "start": "pieges"
+  }
+ },
+ "faces": {
+  "space-grotesk": {
+   "family": "Space Grotesk",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap"
+  },
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+  },
+  "jetbrains-mono": {
+   "family": "JetBrains Mono",
+   "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"
+  }
+ },
+ "designSystems": []
+}

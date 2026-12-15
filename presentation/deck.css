@@ -1,0 +1,36 @@
+body{font-family:'Inter',Arial,sans-serif;color:#E8EEF9}
+h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif;color:#FFFFFF}
+section{padding:128px;counter-increment:page}
+.s-a{background:#0B1220}
+.s-b{background:#101A2E}
+.s-hero{background:linear-gradient(135deg,#0B1220,#16305A)}
+.eyebrow{font-size:26px;font-weight:600;color:#F5B544;letter-spacing:4px;margin:0 0 14px}
+h2{font-size:60px;margin:0 0 44px;font-weight:600}
+.lead{font-size:34px;line-height:1.4;color:#B6C4DE;margin:0 0 40px}
+.row{display:flex;gap:32px}
+.col{display:flex;flex-direction:column;gap:32px}
+.card{flex:1;background:#14213B;border:2px solid #22324F;border-radius:20px;padding:36px}
+.card h3{font-size:36px;margin:0 0 14px;font-weight:600}
+.ct{font-size:28px;line-height:1.4;color:#B6C4DE;margin:0}
+.t1{color:#2DD4BF !important}.t2{color:#F5B544 !important}.t3{color:#FF7A7A !important}.t4{color:#A9B8D6 !important}
+.num{font-family:'Space Grotesk',Arial,sans-serif;font-size:64px;font-weight:700;color:#F5B544;margin:0 0 10px}
+.codebox{background:#0A0F1B;border:2px solid #22324F;border-radius:16px;padding:28px 36px}
+.code{font-family:'JetBrains Mono','Courier New',monospace;font-size:24px;line-height:1.45;color:#D6E0F5;margin:0}
+.k{color:#2DD4BF}.s{color:#F5B544}.c{color:#6B7C9B}.n{color:#FF9F7A}
+table{font-size:30px;color:#E8EEF9}
+tr.h{background:#1B2B4A}
+.pill{font-size:34px;font-weight:600;color:#0B1220;background:#F5B544;border-radius:999px;padding:16px 40px}
+.fragment{opacity:0;transform:translateX(-36px);transition:opacity .45s,transform .45s}
+.fragment.rl{transform:translateX(36px)}
+.fragment.visible{opacity:1;transform:none}
+.bar.fragment,.bar.fragment.visible{transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(-24px)}}
+@keyframes rise2{from{opacity:0;transform:translateY(40px)}}
+.hdr{position:absolute;width:280px;height:70px;border-radius:14px;display:flex;align-items:center;justify-content:center;animation:rise .6s both;animation-delay:calc(var(--i) * 150ms)}
+.hdr p{font-size:32px;font-weight:600;margin:0;color:#FFFFFF}
+.bar{position:absolute;border-radius:6px}
+.msg{position:absolute;text-align:center}
+.ml{font-size:28px;font-weight:600;margin:0 0 6px}
+.hero-t{animation:rise2 .8s both}
+.hero-s{animation:rise2 .8s both;animation-delay:.25s}
+.hint{position:absolute;left:1092px;top:78px;width:700px;font-size:26px;color:#9FB0CC;text-align:right;margin:0}

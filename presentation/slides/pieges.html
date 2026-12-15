@@ -1,0 +1,15 @@
+<section id="pieges" lang="fr" class="s-b" data-transition="fade">
+<p class="eyebrow">À RETENIR</p>
+<h2>Six pièges classiques</h2>
+<div class="col">
+<div class="row">
+<div class="card"><h3 class="t1">AutoFlush = true</h3><p class="ct">Sans flush, la ligne reste dans le tampon et le pair attend indéfiniment.</p></div>
+<div class="card"><h3 class="t2">Un message = une ligne</h3><p class="ct">ReadLineAsync bloque jusqu’au retour à la ligne : toujours WriteLineAsync.</p></div>
+<div class="card"><h3 class="t3">Prix en decimal</h3><p class="ct">Pas de double pour l’argent. InvariantCulture : même point décimal partout.</p></div>
+</div>
+<div class="row">
+<div class="card"><h3 class="t1">État par client</h3><p class="ct">commande est locale à la connexion, menu est en lecture seule : pas de lock.</p></div>
+<div class="card"><h3 class="t2">Tout ou rien</h3><p class="ct">Un item invalide : toute la ligne est refusée, rien n’est ajouté.</p></div>
+<div class="card"><h3 class="t3">Port occupé</h3><p class="ct">SocketException 48 : un ancien serveur écoute déjà. Changer de port ou l’arrêter.</p></div>
+</div></div>
+</section>

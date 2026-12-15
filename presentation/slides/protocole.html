@@ -1,0 +1,11 @@
+<section id="protocole" lang="fr" class="s-b" data-transition="fade">
+<p class="eyebrow">DU DIAGRAMME AU PROTOCOLE</p>
+<h2>Chaque message devient une ligne TCP</h2>
+<table><tr class="h"><th style="width:16%">Message</th><th style="width:22%">De → vers</th><th style="width:27%">Ligne envoyée</th><th style="width:35%">Réponse</th></tr>
+<tr><td>menu ?</td><td>Client → Serveur</td><td>MENU?</td><td>MENU id;plat;prix … MENU END</td></tr>
+<tr><td>commande</td><td>Client → Serveur</td><td>COMMANDE 1:5,3:2</td><td>OK Café x5, Croissant x2</td></tr>
+<tr><td>addition</td><td>Client → Serveur</td><td>ADDITION</td><td>LIGNE … puis TOTAL 66</td></tr>
+<tr><td>stop</td><td>Utilisateur → les deux</td><td>STOP</td><td>BYE</td></tr></table>
+<p class="ct" style="margin-top:36px">Un message = une ligne de texte terminée par un retour à la ligne.</p>
+<aside>Le protocole texte est notre choix de conception : simple à déboguer avec telnet ou nc.</aside>
+</section>

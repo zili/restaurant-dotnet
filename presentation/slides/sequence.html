@@ -1,0 +1,24 @@
+<section id="sequence" lang="fr" class="s-a" style="padding:64px 128px" data-transition="fade">
+<h2 style="font-size:56px;margin:0">Diagramme de séquence du TP</h2>
+<p class="hint">Clic ou flèche → : message suivant</p>
+<div class="hdr" style="left:200px;top:170px;background:#1B2B4A;border:2px solid #A9B8D6;--i:0"><p>Utilisateur</p></div>
+<div class="hdr" style="left:820px;top:170px;background:#0F3B3A;border:2px solid #2DD4BF;--i:1"><p>Serveur</p></div>
+<div class="hdr" style="left:1440px;top:170px;background:#3A2A0F;border:2px solid #F5B544;--i:2"><p>Client</p></div>
+<x-connector x1="340" y1="240" x2="340" y2="960" head="none" style="color:#3A4F78;border-style:dashed;border-width:3px"></x-connector>
+<x-connector x1="960" y1="240" x2="960" y2="960" head="none" style="color:#3A4F78;border-style:dashed;border-width:3px"></x-connector>
+<x-connector x1="1580" y1="240" x2="1580" y2="960" head="none" style="color:#3A4F78;border-style:dashed;border-width:3px"></x-connector>
+<div class="bar fragment" data-fragment-index="1" style="left:946px;top:328px;width:28px;height:612px;background:#0F3B3A;border:2px solid #2DD4BF"></div>
+<div class="bar fragment" data-fragment-index="2" style="left:1566px;top:412px;width:28px;height:528px;background:#3A2A0F;border:2px solid #F5B544"></div>
+<div class="bar fragment" data-fragment-index="3" style="left:962px;top:496px;width:24px;height:96px;background:#14554F;border:2px solid #2DD4BF"></div>
+<div class="bar fragment" data-fragment-index="5" style="left:962px;top:664px;width:24px;height:96px;background:#14554F;border:2px solid #2DD4BF"></div>
+<div class="msg fragment" data-fragment-index="1" style="left:340px;top:290px;width:606px;"><p class="ml" style="color:#A9B8D6;">lancer le serveur</p><svg width="606" height="20" viewBox="0 0 606 20" aria-label="flèche lancer le serveur"><path d="M0 10 H594" stroke="#A9B8D6" stroke-width="4" fill="none"/><polygon points="606 10 590 2 590 18" fill="#A9B8D6"/></svg></div>
+<div class="msg fragment" data-fragment-index="2" style="left:340px;top:374px;width:1226px;text-align:right;padding-right:80px;"><p class="ml" style="color:#A9B8D6;text-align:right;padding-right:80px;">lancer le client</p><svg width="1226" height="20" viewBox="0 0 1226 20" aria-label="flèche lancer le client"><path d="M0 10 H1214" stroke="#A9B8D6" stroke-width="4" fill="none"/><polygon points="1226 10 1210 2 1210 18" fill="#A9B8D6"/></svg></div>
+<div class="msg fragment rl" data-fragment-index="3" style="left:986px;top:458px;width:580px;"><p class="ml" style="color:#2DD4BF;">menu ?</p><svg width="580" height="20" viewBox="0 0 580 20" aria-label="flèche menu ?"><path d="M580 10 H12" stroke="#2DD4BF" stroke-width="4" fill="none"/><polygon points="0 10 16 2 16 18" fill="#2DD4BF"/></svg></div>
+<div class="msg fragment" data-fragment-index="4" style="left:986px;top:542px;width:580px;"><p class="ml" style="color:#F5B544;">menu</p><svg width="580" height="20" viewBox="0 0 580 20" aria-label="flèche menu"><path d="M0 10 H568" stroke="#F5B544" stroke-width="4" fill="none"/><polygon points="580 10 564 2 564 18" fill="#F5B544"/></svg></div>
+<div class="msg fragment rl" data-fragment-index="5" style="left:986px;top:626px;width:580px;"><p class="ml" style="color:#2DD4BF;">commande (id:nombre)</p><svg width="580" height="20" viewBox="0 0 580 20" aria-label="flèche commande (id:nombre)"><path d="M580 10 H12" stroke="#2DD4BF" stroke-width="4" fill="none"/><polygon points="0 10 16 2 16 18" fill="#2DD4BF"/></svg></div>
+<div class="msg fragment" data-fragment-index="6" style="left:986px;top:710px;width:580px;"><p class="ml" style="color:#F5B544;">addition</p><svg width="580" height="20" viewBox="0 0 580 20" aria-label="flèche addition"><path d="M0 10 H568" stroke="#F5B544" stroke-width="4" fill="none"/><polygon points="580 10 564 2 564 18" fill="#F5B544"/></svg></div>
+<div class="msg fragment" data-fragment-index="7" style="left:340px;top:794px;width:606px;"><p class="ml" style="color:#FF7A7A;">stop</p><svg width="606" height="20" viewBox="0 0 606 20" aria-label="flèche stop"><path d="M0 10 H594" stroke="#FF7A7A" stroke-width="4" fill="none"/><polygon points="606 10 590 2 590 18" fill="#FF7A7A"/></svg></div>
+<div class="msg fragment" data-fragment-index="8" style="left:340px;top:878px;width:1226px;text-align:right;padding-right:80px;"><p class="ml" style="color:#FF7A7A;text-align:right;padding-right:80px;">stop</p><svg width="1226" height="20" viewBox="0 0 1226 20" aria-label="flèche stop"><path d="M0 10 H1214" stroke="#FF7A7A" stroke-width="4" fill="none"/><polygon points="1226 10 1210 2 1210 18" fill="#FF7A7A"/></svg></div>
+
+<aside>Dérouler message par message. 1-2 : l’utilisateur lance serveur puis client. 3-4 : menu ? / menu. 5-6 : commande puis addition. 7-8 : stop. Les barres vertes sont les activations du serveur : une longue tant qu’il tourne, une courte par requête traitée.</aside>
+</section>

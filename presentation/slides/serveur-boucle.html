@@ -1,0 +1,23 @@
+<section id="serveur-boucle" lang="fr" class="s-b" data-transition="fade">
+<p class="eyebrow">CORRECTION · 3/6</p>
+<h2>Serveur : traiter un client</h2>
+<div class="codebox" style=""><pre class="code"><span class="k">async</span> Task HandleClient(TcpClient client)
+{
+    <span class="k">using</span> <span class="k">var</span> stream = client.GetStream();
+    <span class="k">using</span> <span class="k">var</span> reader = <span class="k">new</span> StreamReader(stream);
+    <span class="k">using</span> <span class="k">var</span> writer = <span class="k">new</span> StreamWriter(stream) { AutoFlush = <span class="k">true</span> };
+    <span class="k">var</span> commande = <span class="k">new</span> Dictionary&lt;int, int&gt;();   <span class="c">// état propre au client</span>
+
+    <span class="k">while</span> (<span class="k">await</span> reader.ReadLineAsync() <span class="k">is</span> { } ligne)
+    {
+        <span class="k">var</span> parts = ligne.Split(' ', <span class="n">2</span>, StringSplitOptions.TrimEntries);
+        <span class="k">switch</span> (parts[<span class="n">0</span>].ToUpperInvariant())
+        {
+            <span class="k">case</span> <span class="s">"MENU?"</span>:    <span class="c">/* envoie MENU id;plat;prix … MENU END */</span> <span class="k">break</span>;
+            <span class="k">case</span> <span class="s">"COMMANDE"</span>: <span class="c">/* valide puis ajoute à la commande */</span>    <span class="k">break</span>;
+            <span class="k">case</span> <span class="s">"ADDITION"</span>: <span class="c">/* LIGNE … puis TOTAL */</span>                  <span class="k">break</span>;
+            <span class="k">case</span> <span class="s">"STOP"</span>:     <span class="k">await</span> writer.WriteLineAsync(<span class="s">"BYE"</span>); <span class="k">return</span>;
+        }
+    }
+}</pre></div>
+</section>

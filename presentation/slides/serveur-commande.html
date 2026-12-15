@@ -1,0 +1,22 @@
+<section id="serveur-commande" lang="fr" class="s-b" data-transition="fade">
+<p class="eyebrow">CORRECTION · 5/6</p>
+<h2>Serveur : COMMANDE 1:5,3:2</h2>
+<div class="codebox" style=""><pre class="code"><span class="k">case</span> <span class="s">"COMMANDE"</span>:   <span class="c">// ex : COMMANDE 1:5,3:2</span>
+    <span class="k">var</span> items = <span class="k">new</span> List&lt;(int Id, int Nb)&gt;();
+    <span class="k">var</span> valide = parts.Length &gt; <span class="n">1</span>;
+    <span class="k">if</span> (valide)
+        <span class="k">foreach</span> (<span class="k">var</span> item <span class="k">in</span> parts[<span class="n">1</span>].Split(','))
+        {
+            <span class="k">var</span> kv = item.Split(':');
+            <span class="k">if</span> (kv.Length == <span class="n">2</span> &amp;&amp; int.TryParse(kv[<span class="n">0</span>], <span class="k">out</span> <span class="k">var</span> id) &amp;&amp; menu.ContainsKey(id)
+                &amp;&amp; int.TryParse(kv[<span class="n">1</span>], <span class="k">out</span> <span class="k">var</span> nb) &amp;&amp; nb &gt; <span class="n">0</span>)
+                items.Add((id, nb));
+            <span class="k">else</span> { valide = <span class="k">false</span>; <span class="k">break</span>; }
+        }
+    <span class="k">if</span> (valide) {      <span class="c">// tout ou rien</span>
+        <span class="k">foreach</span> (<span class="k">var</span> (id, nb) <span class="k">in</span> items) commande[id] = commande.GetValueOrDefault(id) + nb;
+        <span class="k">await</span> writer.WriteLineAsync(<span class="s">"OK"</span>);
+    } <span class="k">else</span> <span class="k">await</span> writer.WriteLineAsync(<span class="s">"ERREUR commande invalide"</span>);
+    <span class="k">break</span>;</pre></div>
+<aside>Validation tout ou rien : on remplit une liste temporaire, on ne touche à commande que si tout est valide.</aside>
+</section>

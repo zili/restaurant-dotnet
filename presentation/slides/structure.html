@@ -1,0 +1,15 @@
+<section id="structure" lang="fr" class="s-b" data-transition="fade">
+<p class="eyebrow">CORRECTION · 1/6</p>
+<h2>Structure de la solution</h2>
+<div class="codebox" style=""><pre class="code">Restaurant.sln
+├── Server/
+│   ├── Restaurant.Server.csproj
+│   └── Program.cs      ← TcpListener, menu, boucle d’accueil
+└── Client/
+    ├── Restaurant.Client.csproj
+    └── Program.cs      ← TcpClient, saisie, affichage</pre></div>
+<div class="codebox" style="margin-top:28px"><pre class="code"><span class="k">dotnet</span> <span class="k">new</span> sln -n Restaurant
+<span class="k">dotnet</span> <span class="k">new</span> console -n Restaurant.Server -o Server
+<span class="k">dotnet</span> <span class="k">new</span> console -n Restaurant.Client -o Client
+<span class="k">dotnet</span> sln add Server Client</pre></div>
+</section>

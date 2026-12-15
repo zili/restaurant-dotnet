@@ -59,3 +59,7 @@ Arrêter le serveur : `Ctrl+C`.
 ## Licence
 
 MIT, voir [LICENSE](LICENSE).
+
+## Présentation
+
+Support de cours (énoncé, diagramme de séquence, correction) : sources du deck dans [presentation/](presentation/) (`deck.json`, `deck.css`, une diapositive HTML par fichier dans `slides/`).

@@ -1,0 +1,18 @@
+<section id="client" lang="fr" class="s-a" data-transition="fade">
+<p class="eyebrow">CORRECTION · 6/6</p>
+<h2>Client : suivre le diagramme</h2>
+<div class="codebox" style=""><pre class="code"><span class="k">using</span> <span class="k">var</span> client = <span class="k">new</span> TcpClient();
+<span class="k">await</span> client.ConnectAsync(<span class="s">"127.0.0.1"</span>, <span class="n">5051</span>);
+<span class="k">using</span> <span class="k">var</span> stream = client.GetStream();
+<span class="k">using</span> <span class="k">var</span> reader = <span class="k">new</span> StreamReader(stream);
+<span class="k">using</span> <span class="k">var</span> writer = <span class="k">new</span> StreamWriter(stream) { AutoFlush = <span class="k">true</span> };
+
+<span class="k">await</span> writer.WriteLineAsync(<span class="s">"MENU?"</span>);                   <span class="c">// 1. menu ?</span>
+<span class="k">while</span> (<span class="k">await</span> reader.ReadLineAsync() <span class="k">is</span> { } l &amp;&amp; l != <span class="s">"MENU END"</span>)
+    Console.WriteLine(l);                               <span class="c">// affiche le menu</span>
+
+<span class="k">await</span> writer.WriteLineAsync(<span class="s">$"COMMANDE {saisie}"</span>);      <span class="c">// 2. commande</span>
+<span class="k">await</span> writer.WriteLineAsync(<span class="s">"ADDITION"</span>);                <span class="c">// 3. addition</span>
+<span class="c">/* lire les LIGNE … jusqu’à TOTAL, puis les afficher */</span>
+<span class="k">await</span> writer.WriteLineAsync(<span class="s">"STOP"</span>);                    <span class="c">// 4. stop</span></pre></div>
+</section>

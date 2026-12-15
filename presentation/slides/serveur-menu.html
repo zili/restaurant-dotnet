@@ -1,0 +1,24 @@
+<section id="serveur-menu" lang="fr" class="s-a" data-transition="fade">
+<p class="eyebrow">CORRECTION · 4/6</p>
+<h2>Serveur : MENU? et ADDITION</h2>
+<div class="codebox" style=""><pre class="code"><span class="k">case</span> <span class="s">"MENU?"</span>:
+    <span class="k">foreach</span> (<span class="k">var</span> (id, (plat, prix)) <span class="k">in</span> menu)
+    {
+        <span class="k">var</span> p = prix.ToString(CultureInfo.InvariantCulture);
+        <span class="k">await</span> writer.WriteLineAsync(<span class="s">$"MENU {id};{plat};{p}"</span>);
+    }
+    <span class="k">await</span> writer.WriteLineAsync(<span class="s">"MENU END"</span>);
+    <span class="k">break</span>;
+
+<span class="k">case</span> <span class="s">"ADDITION"</span>:
+    decimal total = <span class="n">0</span>;
+    <span class="k">foreach</span> (<span class="k">var</span> (id, nombre) <span class="k">in</span> commande)
+    {
+        <span class="k">var</span> (plat, prix) = menu[id];
+        total += prix * nombre;
+        <span class="k">await</span> writer.WriteLineAsync(<span class="s">$"LIGNE {plat};{nombre};{prix * nombre}"</span>);
+    }
+    <span class="k">await</span> writer.WriteLineAsync(<span class="s">$"TOTAL {total}"</span>);
+    commande.Clear();
+    <span class="k">break</span>;</pre></div>
+</section>
