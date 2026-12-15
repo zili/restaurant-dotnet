@@ -55,3 +55,7 @@ Arrêter le serveur : `Ctrl+C`.
 | `COMMANDE 1:5,3:2`    | `OK Café x5, Croissant x2` ou `ERREUR commande invalide ...`  |
 | `ADDITION`            | `LIGNE plat;nombre;sous-total` (par plat), puis `TOTAL x`     |
 | `STOP`                | `BYE`                                                         |
+
+## Licence
+
+MIT, voir [LICENSE](LICENSE).
