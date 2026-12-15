@@ -1,0 +1,15 @@
+<section id="ext-contrainte" lang="fr" class="s-b" data-transition="fade">
+<p class="eyebrow">LA CONTRAINTE</p>
+<h2>Deux clients, un dernier croissant</h2>
+<div class="row">
+<div class="card"><h3 class="t3">Sans protection</h3>
+<pre class="code" style="font-size:26px;line-height:1.6">Client A : lit stock = 1
+Client B : lit stock = 1
+Client A : stock = 0  (OK)
+Client B : stock = -1 (surbooking)</pre></div>
+<div class="card"><h3 class="t1">Ce qui est exigé</h3>
+<p class="ct">Jamais plus de plats commandés que le stock disponible, même avec des clients simultanés.</p>
+<p class="ct" style="margin-top:20px">Vérification et décrément doivent former une seule opération atomique.</p></div>
+</div>
+<aside>Race condition classique : vérifier puis décrémenter dans deux sections séparées. Solution attendue : un seul lock autour de la validation et de la mise à jour.</aside>
+</section>
